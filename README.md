@@ -2,12 +2,6 @@
 
 This repository contains the *Digital Guitar Pedal* project created as a semester project during the 2025-2026 academic year at the Faculty of Mathematics and Informatics, University of Bucharest, Computer Science and Information Technology specialization. Code, implementation, explanations, and extra resources (pictures, schematics, documentation) are all included.
 
-## Project Overview
-
-The Digital Guitar Pedal is a real-time audio effects processor built on Arduino Uno, transforming the signal of an electric guitar through three classic rock effects: **Clean Boost**, **Overdrive**, and **Fuzz**. The pedal sits between the guitar and an external amplifier, modifying the audio signal in real time. Unlike analog pedals where each effect requires a dedicated circuit, this digital implementation runs all effects in software on the same hardware — switching between them requires only a few lines of code. The project was developed over three hardware iterations, each teaching valuable lessons about audio circuit design, noise mitigation, and real-time embedded programming. The architecture is inspired by the open-source [pedalSHIELD UNO](https://www.electrosmash.com/pedalshield-uno) by ElectroSmash, with several custom adaptations including an I²C LCD interface and a simplified output filter.
-
-<img width="1200" height="1600" alt="pedala_lcd_bypass" src="https://github.com/user-attachments/assets/16221fd2-8ee3-4df0-80c1-6f78911670e4" />
-
 ## Author
 
 - **Preoteasa Mihai-Alexandru** — Computer Science and Information Technology, University of Bucharest
@@ -15,6 +9,13 @@ The Digital Guitar Pedal is a real-time audio effects processor built on Arduino
 ## Coordinator
 
 - **PhD Student Andrei Dumitriu**
+
+## Project Overview
+
+The Digital Guitar Pedal is a real-time audio effects processor built on Arduino Uno, transforming the signal of an electric guitar through three classic rock effects: **Clean Boost**, **Overdrive**, and **Fuzz**. The pedal sits between the guitar and an external amplifier, modifying the audio signal in real time. Unlike analog pedals where each effect requires a dedicated circuit, this digital implementation runs all effects in software on the same hardware — switching between them requires only a few lines of code. The project was developed over three hardware iterations, each teaching valuable lessons about audio circuit design, noise mitigation, and real-time embedded programming. The architecture is inspired by the open-source [pedalSHIELD UNO](https://www.electrosmash.com/pedalshield-uno) by ElectroSmash, with several custom adaptations including an I²C LCD interface and a simplified output filter.
+
+<img width="1200" height="1600" alt="pedala_lcd_bypass" src="https://github.com/user-attachments/assets/16221fd2-8ee3-4df0-80c1-6f78911670e4" />
+
 
 <details>
 <summary><h1>Digital Guitar Pedal Project</h1></summary>
